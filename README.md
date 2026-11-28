@@ -121,7 +121,5 @@ El producto debe usar al menos una Twin Stablecoin elegible y demostrar una
 transacción onchain real con hash verificable. Los detalles están en la consigna.
 
 ## Contacto
-Bri: araceliaponte2007@gmail.com
-Ivan: ivancharczuk@gmail.com
-Steven Molina: stevmolina.me@gmail.com
+Equipo: Bri, Ivan y Steven Molina. Para escribirnos, abrí un issue en este repo.
 
